@@ -1,6 +1,6 @@
 from pydantic import BaseModel,ConfigDict
 
-class RestaurentRead(BaseModel):
+class RestaurantRead(BaseModel):
     model_config=ConfigDict(from_attributes=True)
 
     id:str
@@ -19,7 +19,7 @@ class DishRead(BaseModel):
     model_config=ConfigDict(from_attributes=True)
 
     id:str
-    restaurent_id:str
+    restaurant_id:str
     name:str
     veg_type:str
     jain_friendly:bool
@@ -29,14 +29,14 @@ class DishRead(BaseModel):
     prep_minutes:int
     rating:float
 
-class RestaurentSearchResponse(BaseModel):
-    items:list[RestaurentRead]
+class RestaurantSearchResponse(BaseModel):
+    items:list[RestaurantRead]
     total:int
     page:int
     page_size:int
 
-class RestaurentMenuResponse(BaseModel):
-    restaurent:RestaurentRead
+class RestaurantMenuResponse(BaseModel):
+    restaurant:RestaurantRead
     items:list[DishRead]
     totals:int
 
