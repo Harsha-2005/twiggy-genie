@@ -38,5 +38,5 @@ class RestaurantSearchResponse(BaseModel):
 class RestaurantMenuResponse(BaseModel):
     restaurant:RestaurantRead
     items:list[DishRead]
-    totals:int
+    total:int
 
